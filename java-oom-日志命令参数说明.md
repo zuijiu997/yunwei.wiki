@@ -1,0 +1,1 @@
+nohup java -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=./java.hprof  -jar target/writing_aids-0.0.1-SNAPSHOT.jar  &
